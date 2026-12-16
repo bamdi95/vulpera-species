@@ -18,7 +18,7 @@
       "max": ""
     },
     "description": {
-      "value": "<p>The first time you take damage after you roll Initiative, you reduce the damage you take by your level (to a minimum of 0 damage).</p><section class=\"secret\"><p><strong>Automation</strong></p><p>When Initiative is rolled, the Vulpera Species module adds a temporary effect that reduces damage by your character level (<code>system.traits.dm.amount.ALL</code>). It is removed after the first damage you take, or when combat ends.</p></section>",
+      "value": "<p>The first time you take damage after you roll Initiative, you reduce the damage you take by your level (to a minimum of 0 damage).</p><section class=\"secret\"><p><strong>Automation</strong></p><p>When Initiative is rolled, the Vulpera Species module adds a temporary effect that reduces damage by your character level (<code>system.traits.dm.amount.ALL</code>). NPCs use their CR, rounded down, minimum 1. It is removed after the first damage you take, or when combat ends.</p></section>",
       "chat": ""
     },
     "source": {
@@ -48,8 +48,8 @@
     "coreVersion": "14.368",
     "systemId": "dnd5e",
     "systemVersion": "6.1.2",
-    "createdTime": 1797428660698,
-    "modifiedTime": 1797428660698,
+    "createdTime": 1797429064659,
+    "modifiedTime": 1797429064659,
     "lastModifiedBy": null,
     "duplicateSource": null,
     "exportSource": null,

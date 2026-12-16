@@ -11,6 +11,16 @@ const MODULE_ID = "vulpera-species";
 const log = (...args) => console.log(`${MODULE_ID} |`, ...args);
 const FEATURE_IDENTIFIER = "nose-for-trouble";
 
+/**
+ * Character level for PCs. NPCs have no level, so they use their CR (rounded down, minimum 1).
+ */
+function getLevel(actor) {
+  const level = actor.system.details?.level;
+  if ( level ) return level;
+  const cr = Number(actor.system.details?.cr);
+  return Number.isFinite(cr) ? Math.max(1, Math.floor(cr)) : 0;
+}
+
 const findFeature = actor => actor?.items.find(i => i.system?.identifier === FEATURE_IDENTIFIER);
 const noseEffects = actor => actor?.effects.filter(e => e.getFlag(MODULE_ID, "noseForTrouble")) ?? [];
 
@@ -35,7 +45,7 @@ Hooks.on("updateCombatant", async (combatant, changes) => {
   const feature = findFeature(actor);
   if ( !feature ) return;
 
-  const level = actor.system.details?.level ?? 0;
+  const level = getLevel(actor);
   log(`Initiative set for ${actor.name}, level ${level}`);
   if ( !level ) return;
 
