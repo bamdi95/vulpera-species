@@ -32,7 +32,7 @@ items.push(fire);
 items.push(feat(ids.nose, "Nose for Trouble", "nose-for-trouble", "icons/creatures/mammals/dog-husky-white-blue.webp",
   "<p>The first time you take damage after you roll Initiative, you reduce the damage you take by your level (to a minimum of 0 damage).</p>" +
   "<section class=\"secret\"><p><strong>Automation</strong></p><p>When Initiative is rolled, the Vulpera Species module adds a temporary effect " +
-  "that reduces damage by your character level (<code>system.traits.dm.amount.ALL</code>). NPCs use their CR, rounded down, minimum 1. It is removed after the first damage you take, or when combat ends.</p></section>"));
+  "that reduces damage by your character level (<code>system.traits.dm.amount.ALL</code>). It is removed after the first damage you take, or when combat ends.</p></section>"));
 
 const nimble = feat(ids.nimble, "Vulpera Nimbleness", "vulpera-nimbleness", "icons/skills/movement/figure-running-gray.webp",
   "<p>You can move through the space of any creature that is a size larger than you, but you can't stop in the same space.</p>");
