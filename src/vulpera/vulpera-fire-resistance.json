@@ -1,0 +1,79 @@
+{
+  "_id": "vulperaFireResis",
+  "name": "Fire Resistance",
+  "type": "feat",
+  "img": "icons/magic/fire/flame-burning-hand-orange.webp",
+  "folder": "vulperaTraitsFld",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "effects": [],
+  "system": {
+    "activities": {},
+    "uses": {
+      "spent": 0,
+      "recovery": [],
+      "max": ""
+    },
+    "description": {
+      "value": "<p>You have Resistance to Fire damage.</p>",
+      "chat": ""
+    },
+    "source": {
+      "custom": "Vulpera",
+      "rules": "2024",
+      "book": "",
+      "license": "",
+      "revision": 1
+    },
+    "enchant": {},
+    "type": {
+      "value": "race",
+      "subtype": ""
+    },
+    "prerequisites": {
+      "level": null,
+      "items": [],
+      "repeatable": false
+    },
+    "properties": [],
+    "requirements": "Vulpera",
+    "identifier": "vulpera-fire-resistance",
+    "advancement": {
+      "vulpFireTraitAdv": {
+        "_id": "vulpFireTraitAdv",
+        "type": "Trait",
+        "configuration": {
+          "mode": "default",
+          "allowReplacements": false,
+          "grants": [
+            "dr:fire"
+          ],
+          "choices": []
+        },
+        "value": {
+          "chosen": []
+        },
+        "level": 0,
+        "hint": "<p>You have Resistance to Fire damage.</p>",
+        "name": "",
+        "flags": {}
+      }
+    },
+    "crewed": false
+  },
+  "_stats": {
+    "coreVersion": "14.368",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1797427436771,
+    "modifiedTime": 1797427436771,
+    "lastModifiedBy": null,
+    "duplicateSource": null,
+    "exportSource": null,
+    "compendiumSource": null
+  },
+  "_key": "!items!vulperaFireResis"
+}

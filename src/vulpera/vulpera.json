@@ -1,0 +1,114 @@
+{
+  "_id": "vulperaSpecies00",
+  "name": "Vulpera",
+  "type": "race",
+  "img": "icons/creatures/mammals/humanoid-cat-skulking-teal.webp",
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "effects": [],
+  "system": {
+    "description": {
+      "value": "<h3>Vulpera Traits</h3><p><strong>Creature Type:</strong> Humanoid<br><strong>Size:</strong> Small (about 4–5 feet tall)<br><strong>Speed:</strong> 30 feet</p><p>As a Vulpera, you have these special traits.</p><p>@Embed[Compendium.vulpera-species.vulpera.Item.vulperaDarkvisio caption=false cite=false nameStyle=inline]</p><p>@Embed[Compendium.vulpera-species.vulpera.Item.vulperaFireResis caption=false cite=false nameStyle=inline]</p><p>@Embed[Compendium.vulpera-species.vulpera.Item.vulperaNoseTroub caption=false cite=false nameStyle=inline]</p><p>@Embed[Compendium.vulpera-species.vulpera.Item.vulperaNimblenes caption=false cite=false nameStyle=inline]</p>",
+      "chat": ""
+    },
+    "source": {
+      "custom": "Vulpera",
+      "rules": "2024",
+      "book": "",
+      "license": "",
+      "revision": 1
+    },
+    "advancement": {
+      "vulpSizeAdvance0": {
+        "_id": "vulpSizeAdvance0",
+        "type": "Size",
+        "configuration": {
+          "sizes": [
+            "sm"
+          ]
+        },
+        "level": 0,
+        "hint": "Small (about 4-5 feet tall)",
+        "value": {},
+        "name": "",
+        "flags": {}
+      },
+      "vulpTraitsGrant0": {
+        "_id": "vulpTraitsGrant0",
+        "type": "ItemGrant",
+        "configuration": {
+          "items": [
+            {
+              "optional": false,
+              "sort": 0,
+              "uuid": "Compendium.vulpera-species.vulpera.Item.vulperaDarkvisio"
+            },
+            {
+              "optional": false,
+              "sort": 0,
+              "uuid": "Compendium.vulpera-species.vulpera.Item.vulperaFireResis"
+            },
+            {
+              "optional": false,
+              "sort": 0,
+              "uuid": "Compendium.vulpera-species.vulpera.Item.vulperaNoseTroub"
+            },
+            {
+              "optional": false,
+              "sort": 0,
+              "uuid": "Compendium.vulpera-species.vulpera.Item.vulperaNimblenes"
+            }
+          ],
+          "optional": false,
+          "spell": null,
+          "sorting": "a"
+        },
+        "value": {},
+        "level": 0,
+        "hint": "",
+        "name": "Vulpera Traits",
+        "flags": {}
+      }
+    },
+    "movement": {
+      "units": null,
+      "hover": false,
+      "speeds": {
+        "walk": "30"
+      },
+      "ignoredDifficultTerrain": []
+    },
+    "senses": {
+      "units": null,
+      "special": "",
+      "ranges": {
+        "darkvision": 60,
+        "blindsight": null,
+        "tremorsense": null,
+        "truesight": null
+      }
+    },
+    "type": {
+      "value": "humanoid",
+      "custom": "",
+      "subtype": ""
+    },
+    "identifier": "vulpera"
+  },
+  "_stats": {
+    "coreVersion": "14.368",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1797427436771,
+    "modifiedTime": 1797427436771,
+    "lastModifiedBy": null,
+    "duplicateSource": null,
+    "exportSource": null,
+    "compendiumSource": null
+  },
+  "_key": "!items!vulperaSpecies00"
+}

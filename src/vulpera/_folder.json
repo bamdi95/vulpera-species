@@ -1,0 +1,23 @@
+{
+  "_id": "vulperaTraitsFld",
+  "name": "Vulpera Traits",
+  "type": "Item",
+  "folder": null,
+  "sorting": "a",
+  "sort": 0,
+  "color": null,
+  "description": "",
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14.368",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1797427436771,
+    "modifiedTime": 1797427436771,
+    "lastModifiedBy": null,
+    "duplicateSource": null,
+    "exportSource": null,
+    "compendiumSource": null
+  },
+  "_key": "!folders!vulperaTraitsFld"
+}

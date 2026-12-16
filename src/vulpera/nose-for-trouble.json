@@ -1,0 +1,59 @@
+{
+  "_id": "vulperaNoseTroub",
+  "name": "Nose for Trouble",
+  "type": "feat",
+  "img": "icons/creatures/mammals/dog-husky-white-blue.webp",
+  "folder": "vulperaTraitsFld",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "effects": [],
+  "system": {
+    "activities": {},
+    "uses": {
+      "spent": 0,
+      "recovery": [],
+      "max": ""
+    },
+    "description": {
+      "value": "<p>The first time you take damage after you roll Initiative, you reduce the damage you take by your level (to a minimum of 0 damage).</p><section class=\"secret\"><p><strong>Automation</strong></p><p>When Initiative is rolled, the Vulpera Species module adds a temporary effect with <code>flags.midi-qol.DR.all</code> equal to your character level. It is removed after the first damage you take, or when combat ends. Requires Midi-QOL (and DAE for the isDamaged expiry).</p></section>",
+      "chat": ""
+    },
+    "source": {
+      "custom": "Vulpera",
+      "rules": "2024",
+      "book": "",
+      "license": "",
+      "revision": 1
+    },
+    "enchant": {},
+    "type": {
+      "value": "race",
+      "subtype": ""
+    },
+    "prerequisites": {
+      "level": null,
+      "items": [],
+      "repeatable": false
+    },
+    "properties": [],
+    "requirements": "Vulpera",
+    "identifier": "nose-for-trouble",
+    "advancement": {},
+    "crewed": false
+  },
+  "_stats": {
+    "coreVersion": "14.368",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1797427436771,
+    "modifiedTime": 1797427436771,
+    "lastModifiedBy": null,
+    "duplicateSource": null,
+    "exportSource": null,
+    "compendiumSource": null
+  },
+  "_key": "!items!vulperaNoseTroub"
+}

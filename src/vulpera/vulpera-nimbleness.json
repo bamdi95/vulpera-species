@@ -1,0 +1,107 @@
+{
+  "_id": "vulperaNimblenes",
+  "name": "Vulpera Nimbleness",
+  "type": "feat",
+  "img": "icons/skills/movement/figure-running-gray.webp",
+  "folder": "vulperaTraitsFld",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "effects": [
+    {
+      "_id": "vulpNimbleEffect",
+      "name": "Vulpera Nimbleness",
+      "img": "icons/skills/movement/figure-running-gray.webp",
+      "origin": "Compendium.vulpera-species.vulpera.Item.vulperaNimblenes",
+      "type": "base",
+      "disabled": false,
+      "transfer": true,
+      "statuses": [],
+      "sort": 0,
+      "description": "",
+      "tint": "#ffffff",
+      "system": {
+        "changes": [
+          {
+            "_id": "vulpNimbleChange",
+            "key": "flags.dnd5e.halflingNimbleness",
+            "value": true,
+            "type": "override",
+            "phase": "initial",
+            "priority": null
+          }
+        ]
+      },
+      "duration": {
+        "value": null,
+        "units": "seconds",
+        "expiry": null,
+        "expired": false
+      },
+      "start": null,
+      "showIcon": 1,
+      "folder": null,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.368",
+        "systemId": "dnd5e",
+        "systemVersion": "6.1.2",
+        "createdTime": 1797427436771,
+        "modifiedTime": 1797427436771,
+        "lastModifiedBy": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "compendiumSource": null
+      },
+      "_key": "!items.effects!vulperaNimblenes.vulpNimbleEffect"
+    }
+  ],
+  "system": {
+    "activities": {},
+    "uses": {
+      "spent": 0,
+      "recovery": [],
+      "max": ""
+    },
+    "description": {
+      "value": "<p>You can move through the space of any creature that is a size larger than you, but you can't stop in the same space.</p>",
+      "chat": ""
+    },
+    "source": {
+      "custom": "Vulpera",
+      "rules": "2024",
+      "book": "",
+      "license": "",
+      "revision": 1
+    },
+    "enchant": {},
+    "type": {
+      "value": "race",
+      "subtype": ""
+    },
+    "prerequisites": {
+      "level": null,
+      "items": [],
+      "repeatable": false
+    },
+    "properties": [],
+    "requirements": "Vulpera",
+    "identifier": "vulpera-nimbleness",
+    "advancement": {},
+    "crewed": false
+  },
+  "_stats": {
+    "coreVersion": "14.368",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1797427436771,
+    "modifiedTime": 1797427436771,
+    "lastModifiedBy": null,
+    "duplicateSource": null,
+    "exportSource": null,
+    "compendiumSource": null
+  },
+  "_key": "!items!vulperaNimblenes"
+}
