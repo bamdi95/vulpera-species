@@ -2,11 +2,13 @@
  * Vulpera Species – Nose for Trouble automation (Foundry v14, dnd5e 6.x, Midi-QOL).
  *
  * When a creature that has the "Nose for Trouble" feature (identifier: nose-for-trouble) gets an
- * initiative value, it receives a temporary effect granting Midi-QOL damage reduction equal to its
- * character level. The effect is removed after the first damage it takes, or when combat ends.
+ * initiative value, it receives a temporary effect that reduces the damage it takes by its character
+ * level, using the dnd5e damage modification pool (system.traits.dm.amount.ALL). The pool is shared
+ * across damage types and is applied before resistance, as in the 2024 rules. The effect is removed after the first damage it takes, or when combat ends.
  */
 
 const MODULE_ID = "vulpera-species";
+const log = (...args) => console.log(`${MODULE_ID} |`, ...args);
 const FEATURE_IDENTIFIER = "nose-for-trouble";
 
 const findFeature = actor => actor?.items.find(i => i.system?.identifier === FEATURE_IDENTIFIER);
@@ -34,30 +36,33 @@ Hooks.on("updateCombatant", async (combatant, changes) => {
   if ( !feature ) return;
 
   const level = actor.system.details?.level ?? 0;
+  log(`Initiative set for ${actor.name}, level ${level}`);
   if ( !level ) return;
 
   await combatant.setFlag(MODULE_ID, "noseForTroubleUsed", true);
   if ( noseEffects(actor).length ) return;
 
-  await actor.createEmbeddedDocuments("ActiveEffect", [{
+  const [effect] = await actor.createEmbeddedDocuments("ActiveEffect", [{
     name: feature.name,
     img: feature.img,
     origin: feature.uuid,
     description: `<p>Reduce the next damage you take by ${level}.</p>`,
     system: {
-      changes: [{ key: "flags.midi-qol.DR.all", type: "add", value: String(level), phase: "initial" }]
+      changes: [{ key: "system.traits.dm.amount.ALL", type: "override", value: String(-level), phase: "initial" }]
     },
     flags: {
       dae: { specialDuration: ["isDamaged"] },
       [MODULE_ID]: { noseForTrouble: true }
     }
   }]);
+  log(`Applied Nose for Trouble to ${actor.name}`, effect, "dm.amount:", actor.system.traits?.dm?.amount);
 });
 
 /* Fallback expiry: damage applied through the dnd5e system (e.g. chat card damage buttons). */
 Hooks.on("dnd5e.applyDamage", async (actor, amount) => {
   if ( amount < 0 ) return; // healing
   if ( !actor?.isOwner ) return;
+  if ( noseEffects(actor).length ) log(`${actor.name} took ${amount} damage, removing Nose for Trouble`);
   await removeNoseEffects(actor);
 });
 

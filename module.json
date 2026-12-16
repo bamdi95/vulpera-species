@@ -2,7 +2,7 @@
   "id": "vulpera-species",
   "title": "Vulpera Species",
   "description": "Vulpera species for D&D 5e (2024 rules) with Midi-QOL automation for Nose for Trouble.",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "authors": [
     {
       "name": "András Beszterczey"
@@ -24,14 +24,9 @@
     ],
     "recommends": [
       {
-        "id": "midi-qol",
-        "type": "module",
-        "reason": "Applies the Nose for Trouble damage reduction (flags.midi-qol.DR.all)."
-      },
-      {
         "id": "dae",
         "type": "module",
-        "reason": "Removes the Nose for Trouble effect after the first damage (isDamaged)."
+        "reason": "Removes the Nose for Trouble effect after the first damage in Midi-QOL workflows (isDamaged)."
       }
     ]
   },
