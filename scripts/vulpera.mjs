@@ -1,10 +1,15 @@
 /**
- * Vulpera Species – Nose for Trouble automation (Foundry v14, dnd5e 6.x, Midi-QOL).
+ * Vulpera Species – Nose for Trouble automation (Foundry v14, dnd5e 6.x).
  *
  * When a creature that has the "Nose for Trouble" feature (identifier: nose-for-trouble) gets an
  * initiative value, it receives a temporary effect that reduces the damage it takes by its character
- * level, using the dnd5e damage modification pool (system.traits.dm.amount.ALL). The pool is shared
- * across damage types and is applied before resistance, as in the 2024 rules. The effect is removed after the first damage it takes, or when combat ends.
+ * level, using the dnd5e damage modification pool (system.traits.dm.amount.ALL). The change is added
+ * to any existing modification rather than replacing it. The pool is shared across damage types and
+ * is applied before resistance, as in the 2024 rules.
+ *
+ * The effect is removed after the first damage the creature takes (DAE's isDamaged in Midi-QOL
+ * workflows, or the dnd5e.applyDamage hook below for system damage), or when combat ends.
+ * Does not depend on Midi-QOL; DAE is optional.
  */
 
 const MODULE_ID = "vulpera-species";
@@ -48,7 +53,7 @@ Hooks.on("updateCombatant", async (combatant, changes) => {
     origin: feature.uuid,
     description: `<p>Reduce the next damage you take by ${level}.</p>`,
     system: {
-      changes: [{ key: "system.traits.dm.amount.ALL", type: "override", value: String(-level), phase: "initial" }]
+      changes: [{ key: "system.traits.dm.amount.ALL", type: "add", value: String(-level), phase: "initial" }]
     },
     flags: {
       dae: { specialDuration: ["isDamaged"] },
