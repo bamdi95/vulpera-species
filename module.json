@@ -1,7 +1,7 @@
 {
   "id": "vulpera-species",
   "title": "Vulpera Species",
-  "description": "Vulpera species for D&D 5e (2024 rules) with Midi-QOL automation for Nose for Trouble.",
+  "description": "Vulpera species for D&D 5e (2024 rules) with automation for Nose for Trouble. Works with or without Midi-QOL; DAE optional.",
   "version": "1.0.3",
   "authors": [
     {
