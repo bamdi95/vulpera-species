@@ -1,5 +1,5 @@
-2026/12/16-14:44:21.004758 7ff9377fe6c0 Delete type=3 #1
-2026/12/16-14:44:21.010302 7ff935ffb6c0 Level-0 table #5: started
-2026/12/16-14:44:21.010795 7ff935ffb6c0 Level-0 table #5: 3459 bytes OK
-2026/12/16-14:44:21.010959 7ff935ffb6c0 Delete type=0 #3
-2026/12/16-14:44:21.011066 7ff935ffb6c0 Manual compaction at level-0 from '!folders!vulperaTraitsFld' @ 72057594037927935 : 1 .. '!items.effects!vulperaNimblenes.vulpNimbleEffect' @ 0 : 0; will stop at (end)
+2026/12/20-20:37:03.755914 7fd1ce7fc6c0 Delete type=3 #1
+2026/12/20-20:37:03.762772 7fd1cdffb6c0 Level-0 table #5: started
+2026/12/20-20:37:03.763213 7fd1cdffb6c0 Level-0 table #5: 3459 bytes OK
+2026/12/20-20:37:03.763342 7fd1cdffb6c0 Delete type=0 #3
+2026/12/20-20:37:03.763470 7fd1cdffb6c0 Manual compaction at level-0 from '!folders!vulperaTraitsFld' @ 72057594037927935 : 1 .. '!items.effects!vulperaNimblenes.vulpNimbleEffect' @ 0 : 0; will stop at (end)
