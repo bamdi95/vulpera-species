@@ -28,15 +28,3 @@ On The Forge: Bazaar → Install From Manifest.
 npm install
 npm run build
 ```
-
-## Releasing
-
-1. Merge your changes into `main` through a pull request.
-2. On GitHub: **Releases → Draft a new release**.
-3. Create a new tag `vX.Y.Z` (e.g. `v1.0.5`) on `main`, write the release notes, and publish.
-4. The **Release** workflow sets `version`, `manifest` and `download` in `module.json` from the tag,
-   builds the pack and zip, and attaches `module.json` and `vulpera-species.zip` to the release.
-5. Foundry / the Forge pick up the update from the latest release's `module.json`.
-
-Versioning: patch (`1.0.x`) for fixes, minor (`1.x.0`) for new features, major (`x.0.0`) for changes
-that break existing characters or worlds.
