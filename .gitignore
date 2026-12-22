@@ -1,2 +1,6 @@
 node_modules/
 dist/
+package-lock.json
+# Built by the release workflow (npm run build)
+packs/
+vulpera-species.zip

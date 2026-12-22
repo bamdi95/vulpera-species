@@ -2,7 +2,7 @@
   "id": "vulpera-species",
   "title": "Vulpera Species",
   "description": "Vulpera species for D&D 5e (2024 rules) with automation for Nose for Trouble. Works with or without Midi-QOL; DAE optional.",
-  "version": "1.0.3",
+  "version": "1.0.4",
   "authors": [
     {
       "name": "András Beszterczey"
@@ -47,6 +47,6 @@
     }
   ],
   "url": "https://github.com/bamdi95/vulpera-species",
-  "manifest": "https://raw.githubusercontent.com/bamdi95/vulpera-species/main/module.json",
-  "download": "https://raw.githubusercontent.com/bamdi95/vulpera-species/main/vulpera-species.zip"
+  "manifest": "https://github.com/bamdi95/vulpera-species/releases/latest/download/module.json",
+  "download": "https://github.com/bamdi95/vulpera-species/releases/download/v1.0.4/vulpera-species.zip"
 }

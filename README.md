@@ -14,16 +14,29 @@ Recommended: DAE (with Midi-QOL). Works without Midi too.
 Manifest URL:
 
 ```
-https://raw.githubusercontent.com/bamdi95/vulpera-species/main/module.json
+https://github.com/bamdi95/vulpera-species/releases/latest/download/module.json
 ```
 
 On The Forge: Bazaar → Install From Manifest.
 
-## Build
+## Development
+
+`src/` holds the item JSON (generated: edit `tools/gen.mjs`, then run `node tools/gen.mjs`).
+`packs/` and `vulpera-species.zip` are build output and are not committed.
 
 ```
 npm install
 npm run build
 ```
 
-`src/` holds the item JSON (regenerate with `node tools/gen.mjs`), `packs/` the compiled LevelDB pack.
+## Releasing
+
+1. Merge your changes into `main` through a pull request.
+2. On GitHub: **Releases → Draft a new release**.
+3. Create a new tag `vX.Y.Z` (e.g. `v1.0.5`) on `main`, write the release notes, and publish.
+4. The **Release** workflow sets `version`, `manifest` and `download` in `module.json` from the tag,
+   builds the pack and zip, and attaches `module.json` and `vulpera-species.zip` to the release.
+5. Foundry / the Forge pick up the update from the latest release's `module.json`.
+
+Versioning: patch (`1.0.x`) for fixes, minor (`1.x.0`) for new features, major (`x.0.0`) for changes
+that break existing characters or worlds.
